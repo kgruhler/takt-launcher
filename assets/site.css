@@ -169,10 +169,10 @@ p { margin: 0; }
 
 /* ---------- Telefon ---------- */
 
-.phone { --pw: 300px; position: relative; width: var(--pw); max-width: 100%; aspect-ratio: 600 / 1304; padding: calc(var(--pw) * .028); border-radius: calc(var(--pw) * .14); background: var(--frame); box-shadow: inset 0 0 0 1px rgba(255,255,255,.09), var(--shadow); flex: none; }
+.phone { --pw: 300px; position: relative; width: var(--pw); max-width: 100%; aspect-ratio: 600 / 1304; padding: calc(var(--pw) * .034); border-radius: calc(var(--pw) * .145); background: var(--frame); box-shadow: inset 0 0 0 1px rgba(255,255,255,.09), var(--shadow); flex: none; }
 [data-look="papier"] .phone { box-shadow: inset 0 0 0 1px rgba(255,255,255,.12), 0 0 0 1px rgba(31,29,26,.08), var(--shadow); }
 .phone .screen { position: relative; width: 100%; height: 100%; border-radius: calc(var(--pw) * .115); overflow: hidden; background: var(--screen); }
-.phone img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.phone img { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: inherit; }
 .hero-phone { --pw: 330px; }
 .lk { display: none !important; }
 [data-look="fokus"] .lk-fokus, [data-look="papier"] .lk-papier, [data-look="ruhig"] .lk-ruhig { display: block !important; }
