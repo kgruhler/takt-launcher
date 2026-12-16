@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Takt Launcher · Your phone, on your time</title>
+<meta name="description" content="A calm home screen for Android: notifications at your times, your people always get through.">
+
+<meta property="og:title" content="Takt Launcher"><meta property="og:description" content="Your phone, on your time."><meta property="og:image" content="https://kgruhler.github.io/takt-launcher/img/en/og.png">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<style>
+@font-face { font-family: "Bricolage"; font-weight: 200 800; font-display: swap; src: url(../fonts/bricolage_grotesque.ttf) format("truetype"); }
+:root { --bg: #16141F; --surface: #24212F; --fg: #F5F0E8; --muted: #ADA8B8; --line: #2E2A3A; --orange: #FF8A3D; --violet: #B9A2FF; --mint: #3DD6B0; --yellow: #FFD84D; color-scheme: dark; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.6; font-size: 17px; }
+main { max-width: 760px; margin: 0 auto; padding: 32px 20px 80px; }
+a { color: inherit; }
+nav { display: flex; justify-content: space-between; align-items: center; gap: 16px; font-size: 15px; }
+nav a { color: var(--muted); text-decoration: none; }
+nav a:hover { color: var(--fg); }
+h1, h2, .brand { font-family: "Bricolage", system-ui, sans-serif; }
+h1 { font-weight: 700; font-size: clamp(38px, 8vw, 64px); letter-spacing: -.02em; line-height: 1.02; margin: 48px 0 16px; }
+h1 em { font-style: normal; color: var(--orange); }
+h2 { font-weight: 700; font-size: 22px; margin: 44px 0 8px; }
+p, li, td { color: var(--muted); }
+strong { color: var(--fg); font-weight: 600; }
+address { font-style: normal; color: var(--fg); }
+table { border-collapse: collapse; width: 100%; font-size: 15px; margin: 12px 0; table-layout: fixed; overflow-wrap: anywhere; }
+td, th { border-bottom: 1px solid var(--line); padding: 10px 8px 10px 0; text-align: left; vertical-align: top; }
+th { color: var(--fg); font-weight: 600; }
+.stand { margin-top: 48px; font-size: 14px; border-top: 1px solid var(--line); padding-top: 16px; }
+.brand { display: flex; align-items: center; gap: 10px; color: var(--fg); font-weight: 700; font-size: 20px; text-decoration: none; }
+.brand img { width: 32px; height: 32px; }
+.lead { font-size: 20px; color: var(--muted); max-width: 560px; }
+.cta { display: inline-block; margin-top: 20px; background: var(--fg); color: var(--bg); font-weight: 700; padding: 14px 22px; border-radius: 16px; text-decoration: none; }
+.shots { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 16px; margin: 40px 0; }
+.shots img { width: 100%; height: auto; border-radius: 18px; display: block; }
+.features { list-style: none; padding: 0; display: grid; gap: 12px; }
+.features li { background: var(--surface); border-radius: 20px; padding: 16px 18px; }
+.features li strong { display: block; font-size: 18px; }
+footer { margin-top: 56px; border-top: 1px solid var(--line); padding-top: 16px; font-size: 14px; color: var(--muted); display: flex; gap: 18px; flex-wrap: wrap; }
+footer a { color: var(--muted); }
+:focus-visible { outline: 2px solid var(--violet); outline-offset: 3px; }
+</style>
+</head>
+<body>
+<main>
+<nav><a class="brand" href="./"><img src="../favicon.svg" alt="">Takt Launcher</a><a href="../" hreflang="de">Deutsch</a></nav>
+<h1>Your phone, <em>on your time.</em></h1>
+<p class="lead">A calm home screen for Android. Your people get through right away, everything else waits for your times. No counters luring you in.</p>
+<a class="cta" href="https://play.google.com/store/apps/details?id=com.kevinnovation.takt" rel="noopener">Coming soon to Google Play</a>
+<div class="shots">
+<img src="../img/en/home.webp" alt="Focus home screen with the Now line and your people" width="540" height="960" loading="lazy">
+<img src="../img/en/takt.webp" alt="Takt: notifications collected at a set time" width="540" height="960" loading="lazy">
+<img src="../img/en/people.webp" alt="Your people: swipe to call or write" width="540" height="960" loading="lazy">
+<img src="../img/en/park.webp" alt="Park a thought" width="540" height="960" loading="lazy">
+<img src="../img/en/week.webp" alt="Your week with calendar and patterns" width="540" height="960" loading="lazy">
+<img src="../img/en/views.webp" alt="Three looks: Focus, Paper, Calm" width="540" height="960" loading="lazy">
+</div>
+<ul class="features">
+<li><strong>Takt</strong>Notifications arrive together at your times, e.g. 12:30 and 6 PM. In between: no counters, no previews.</li>
+<li><strong>Your people</strong>Those who matter always get through. Swipe to call or write, in the messenger you use together.</li>
+<li><strong>Now line</strong>Your next calendar event or your own focus, with the time left in view.</li>
+<li><strong>Park a thought</strong>Jot it down instead of ending up in a feed. Unlock without a goal and Takt reminds you of your thought.</li>
+<li><strong>Your week</strong>The coming days and gentle patterns. No grades, no streaks.</li>
+<li><strong>Three looks</strong>Focus, Paper or Calm, even by time of day.</li>
+</ul>
+<p>Everything stays on your device. No account, no cloud, no ads.</p>
+<footer><a href="privacy.html">Privacy</a><a href="../impressum.html" hreflang="de">Legal notice (Impressum)</a><span>© 2026 Kevin Paul</span></footer>
+</main>
+</body>
+</html>
