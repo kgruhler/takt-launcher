@@ -1,72 +1,410 @@
 <!doctype html>
-<html lang="de">
+<html lang="de" data-look="fokus" class="no-js">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Takt Launcher · Dein Handy in deinem Takt</title>
-<meta name="description" content="Ein ruhiger Startbildschirm für Android: Benachrichtigungen zu deinen Zeiten, deine Menschen immer durch.">
-
-<meta property="og:title" content="Takt Launcher"><meta property="og:description" content="Dein Handy in deinem Takt."><meta property="og:image" content="https://kgruhler.github.io/takt-launcher/img/og.png">
+<meta name="description" content="Ein ruhiger Startbildschirm für Android: Benachrichtigungen kommen gesammelt zu deinen Zeiten, Deine Menschen immer sofort. Ohne Konto, ohne Cloud, ohne Werbung.">
+<link rel="canonical" href="https://kgruhler.github.io/takt-launcher/">
+<link rel="alternate" hreflang="de" href="https://kgruhler.github.io/takt-launcher/">
+<link rel="alternate" hreflang="en" href="https://kgruhler.github.io/takt-launcher/en/">
+<link rel="alternate" hreflang="x-default" href="https://kgruhler.github.io/takt-launcher/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Takt Launcher">
+<meta property="og:title" content="Takt Launcher · Dein Handy in deinem Takt">
+<meta property="og:description" content="Deine Menschen kommen sofort durch, alles andere wartet auf deine Zeiten. Ein ruhiger Startbildschirm für Android.">
+<meta property="og:url" content="https://kgruhler.github.io/takt-launcher/">
+<meta property="og:image" content="https://kgruhler.github.io/takt-launcher/img/og.png">
+<meta property="og:locale" content="de_DE">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#16141F">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<style>
-@font-face { font-family: "Bricolage"; font-weight: 200 800; font-display: swap; src: url(fonts/bricolage_grotesque.ttf) format("truetype"); }
-:root { --bg: #16141F; --surface: #24212F; --fg: #F5F0E8; --muted: #ADA8B8; --line: #2E2A3A; --orange: #FF8A3D; --violet: #B9A2FF; --mint: #3DD6B0; --yellow: #FFD84D; color-scheme: dark; }
-* { box-sizing: border-box; }
-body { margin: 0; background: var(--bg); color: var(--fg); font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.6; font-size: 17px; }
-main { max-width: 760px; margin: 0 auto; padding: 32px 20px 80px; }
-a { color: inherit; }
-nav { display: flex; justify-content: space-between; align-items: center; gap: 16px; font-size: 15px; }
-nav a { color: var(--muted); text-decoration: none; }
-nav a:hover { color: var(--fg); }
-h1, h2, .brand { font-family: "Bricolage", system-ui, sans-serif; }
-h1 { font-weight: 700; font-size: clamp(38px, 8vw, 64px); letter-spacing: -.02em; line-height: 1.02; margin: 48px 0 16px; }
-h1 em { font-style: normal; color: var(--orange); }
-h2 { font-weight: 700; font-size: 22px; margin: 44px 0 8px; }
-p, li, td { color: var(--muted); }
-strong { color: var(--fg); font-weight: 600; }
-address { font-style: normal; color: var(--fg); }
-table { border-collapse: collapse; width: 100%; font-size: 15px; margin: 12px 0; table-layout: fixed; overflow-wrap: anywhere; }
-td, th { border-bottom: 1px solid var(--line); padding: 10px 8px 10px 0; text-align: left; vertical-align: top; }
-th { color: var(--fg); font-weight: 600; }
-.stand { margin-top: 48px; font-size: 14px; border-top: 1px solid var(--line); padding-top: 16px; }
-.brand { display: flex; align-items: center; gap: 10px; color: var(--fg); font-weight: 700; font-size: 20px; text-decoration: none; }
-.brand img { width: 32px; height: 32px; }
-.lead { font-size: 20px; color: var(--muted); max-width: 560px; }
-.cta { display: inline-block; margin-top: 20px; background: var(--fg); color: var(--bg); font-weight: 700; padding: 14px 22px; border-radius: 16px; text-decoration: none; }
-.shots { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 16px; margin: 40px 0; }
-.shots img { width: 100%; height: auto; border-radius: 18px; display: block; }
-.features { list-style: none; padding: 0; display: grid; gap: 12px; }
-.features li { background: var(--surface); border-radius: 20px; padding: 16px 18px; }
-.features li strong { display: block; font-size: 18px; }
-footer { margin-top: 56px; border-top: 1px solid var(--line); padding-top: 16px; font-size: 14px; color: var(--muted); display: flex; gap: 18px; flex-wrap: wrap; }
-footer a { color: var(--muted); }
-:focus-visible { outline: 2px solid var(--violet); outline-offset: 3px; }
-</style>
+<script>(function(d){d.className="js";try{var q=/[?&]look=(\w+)/.exec(location.search),l=q?q[1]:localStorage.getItem("takt-look");if(l==="fokus"||l==="papier"||l==="ruhig")d.setAttribute("data-look",l)}catch(e){}})(document.documentElement)</script>
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/site.js" defer></script>
 </head>
 <body>
-<main>
-<nav><a class="brand" href="./"><img src="favicon.svg" alt="">Takt Launcher</a><a href="en/" hreflang="en">English</a></nav>
-<h1>Dein Handy in <em>deinem Takt.</em></h1>
-<p class="lead">Ein ruhiger Startbildschirm für Android. Deine Menschen kommen sofort durch, alles andere wartet auf deine Zeiten. Ohne Zahlen, die dich locken.</p>
-<a class="cta" href="https://play.google.com/store/apps/details?id=com.kevinnovation.takt" rel="noopener">Bald bei Google Play</a>
-<div class="shots">
-<img src="img/home.webp" alt="Startseite Fokus mit Jetzt-Zeile und Deinen Menschen" width="540" height="960" loading="lazy">
-<img src="img/takt.webp" alt="Takt: gesammelte Benachrichtigungen zur festen Zeit" width="540" height="960" loading="lazy">
-<img src="img/people.webp" alt="Deine Menschen: wischen zum Anrufen oder Schreiben" width="540" height="960" loading="lazy">
-<img src="img/park.webp" alt="Gedanken parken" width="540" height="960" loading="lazy">
-<img src="img/week.webp" alt="Deine Woche mit Kalender und Mustern" width="540" height="960" loading="lazy">
-<img src="img/views.webp" alt="Drei Ansichten: Fokus, Papier, Ruhig" width="540" height="960" loading="lazy">
-</div>
-<ul class="features">
-<li><strong>Takt</strong>Benachrichtigungen kommen gesammelt zu deinen Zeiten, z. B. 12:30 und 18:00. Dazwischen: keine Zahlen, keine Vorschau.</li>
-<li><strong>Deine Menschen</strong>Wer dir wichtig ist, kommt immer durch. Wischen zum Anrufen oder Schreiben, im Messenger, den ihr nutzt.</li>
-<li><strong>Jetzt-Zeile</strong>Der nächste Termin aus deinem Kalender oder dein eigener Fokus, mit Restzeit im Blick.</li>
-<li><strong>Gedanken parken</strong>Kurz notieren statt im Feed zu landen. Entsperrst du ziellos, erinnert Takt dich an deinen Gedanken.</li>
-<li><strong>Deine Woche</strong>Termine der nächsten Tage und sanfte Muster, keine Noten, keine Streaks.</li>
-<li><strong>Drei Ansichten</strong>Fokus, Papier oder Ruhig, auf Wunsch nach Tageszeit.</li>
-</ul>
-<p>Alles bleibt auf deinem Gerät. Kein Konto, keine Cloud, keine Werbung.</p>
-<footer><a href="datenschutz.html">Datenschutz</a><a href="impressum.html">Impressum</a><span>© 2026 Kevin Paul</span></footer>
+<a class="skip" href="#main">Zum Inhalt</a>
+<div class="margin-line" aria-hidden="true"></div>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="./" aria-label="Takt Launcher, Startseite">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#16141F"/><rect x="12" y="26" width="7" height="16" rx="3.5" fill="#B9A2FF"/><rect x="23" y="18" width="7" height="28" rx="3.5" fill="#FF8A3D"/><rect x="34" y="24" width="7" height="18" rx="3.5" fill="#3DD6B0"/><rect x="45" y="14" width="7" height="34" rx="3.5" fill="#FFD84D"/></svg>
+      <span>Takt<span class="brand-long"> Launcher</span></span>
+    </a>
+    <div class="looks js-only" role="group" aria-label="Ansicht dieser Seite">
+      <button type="button" data-set-look="fokus" aria-pressed="true">Fokus</button>
+      <button type="button" data-set-look="papier" aria-pressed="false">Papier</button>
+      <button type="button" data-set-look="ruhig" aria-pressed="false">Ruhig</button>
+    </div>
+    <a class="lang" href="en/" hreflang="en" lang="en" aria-label="English version">EN</a>
+  </div>
+</header>
+
+<nav class="tabs" aria-label="Register">
+  <a href="#top">Heute</a><a href="#takt">Post</a><a href="#menschen">Menschen</a><a href="#parken">Gedanken</a><a href="#woche">Woche</a><a href="#apps">Apps</a>
+</nav>
+
+<main id="main">
+
+<section class="hero wrap" id="top">
+  <div class="hero-text">
+    <p class="eyebrow">Startbildschirm für Android</p>
+    <h1>Dein Handy in <em>deinem Takt.</em></h1>
+    <p class="lead">Takt sperrt nichts. Er bestimmt, wann dich etwas erreicht: <strong>Deine Menschen sofort</strong>, alles andere gesammelt zu deinen Zeiten. Und was als Nächstes ansteht, hast du immer im Blick.</p>
+    <div class="cta-row">
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.kevinnovation.takt" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 3.8v16.4c0 .8.9 1.3 1.6.8l13-8.2c.6-.4.6-1.3 0-1.7l-13-8.1C5.9 2.5 5 3 5 3.8Z"/></svg>Bald bei Google Play</a>
+      <a class="link-quiet" href="#takt">So funktioniert es <span aria-hidden="true">↓</span></a>
+    </div>
+  </div>
+
+  <figure class="hero-phone phone">
+    <div class="screen">
+      <img class="lk lk-fokus" src="img/shots/de/fokus-home.webp" width="600" height="1304" alt="Startseite in der Ansicht Fokus: Uhr, ein großer JETZT-Block „Zahnarzt, 42 Min.“ mit Restzeit-Balken, Deine Menschen und „Nächster Takt um 12:30“.">
+      <img class="lk lk-papier" src="img/shots/de/papier-home.webp" width="600" height="1304" loading="lazy" alt="Startseite in der Ansicht Papier: Uhr in Serifenschrift, Zahnarzt in 42 Minuten, nächster Takt, Deine Menschen und Registerreiter am Rand.">
+      <img class="lk lk-ruhig" src="img/shots/de/ruhig-home.webp" width="600" height="1304" loading="lazy" alt="Startseite in der Ansicht Ruhig: große Uhr, Zahnarzt in 42 Minuten, nächster Takt um 12:30, Deine Menschen und Lieblings-Apps als Text.">
+    </div>
+  </figure>
+
+  <div class="day">
+    <input class="vh" type="radio" name="day" id="day-off" checked>
+    <input class="vh" type="radio" name="day" id="day-on">
+    <div class="day-head">
+      <p class="day-title">Ein Tag mit deinem Handy</p>
+      <div class="seg"><label for="day-off">Ohne Takt</label><label for="day-on">Mit Takt</label></div>
+    </div>
+    <div class="day-stage" aria-hidden="true">
+      <div class="day-line"></div>
+      <span class="tick" style="--t:6"></span><span class="tick" style="--t:12"></span><span class="tick" style="--t:18"></span>
+      <i class="p" style="--t:6.98;--y:38;--to:12.5;--d:0"></i><i class="p" style="--t:7.07;--y:42;--to:12.5;--d:1"></i><i class="p" style="--t:7.18;--y:-43;--to:12.5;--d:2"></i><i class="p" style="--t:7.19;--y:45;--to:12.5;--d:3"></i><i class="p" style="--t:7.34;--y:-38;--to:12.5;--d:4"></i><i class="p" style="--t:7.44;--y:-36;--to:12.5;--d:5"></i><i class="p" style="--t:7.54;--y:-35;--to:12.5;--d:6"></i><i class="p" style="--t:8.52;--y:30;--to:12.5;--d:7"></i><i class="p" style="--t:8.53;--y:-52;--to:12.5;--d:8"></i><i class="p" style="--t:8.87;--y:-37;--to:12.5;--d:9"></i><i class="p" style="--t:8.98;--y:-23;--to:12.5;--d:10"></i><i class="p" style="--t:8.99;--y:17;--to:12.5;--d:11"></i><i class="p" style="--t:9.02;--y:-51;--to:12.5;--d:12"></i><i class="p" style="--t:9.33;--y:19;--to:12.5;--d:13"></i><i class="p" style="--t:9.65;--y:18;--to:12.5;--d:14"></i><i class="p" style="--t:9.86;--y:24;--to:12.5;--d:15"></i><i class="p" style="--t:9.92;--y:-35;--to:12.5;--d:16"></i><i class="p" style="--t:10.35;--y:20;--to:12.5;--d:17"></i><i class="p" style="--t:10.49;--y:-20;--to:12.5;--d:18"></i><i class="p" style="--t:11.17;--y:42;--to:12.5;--d:19"></i><i class="p" style="--t:11.31;--y:31;--to:12.5;--d:20"></i><i class="p" style="--t:12.92;--y:22;--to:18;--d:21"></i><i class="p" style="--t:13.02;--y:30;--to:18;--d:22"></i><i class="p" style="--t:13.31;--y:-33;--to:18;--d:23"></i><i class="p" style="--t:13.48;--y:-31;--to:18;--d:24"></i><i class="p" style="--t:14.06;--y:38;--to:18;--d:25"></i><i class="p" style="--t:14.26;--y:-34;--to:18;--d:26"></i><i class="p" style="--t:14.6;--y:43;--to:18;--d:27"></i><i class="p" style="--t:14.75;--y:42;--to:18;--d:28"></i><i class="p" style="--t:14.83;--y:-17;--to:18;--d:29"></i><i class="p" style="--t:14.89;--y:-16;--to:18;--d:30"></i><i class="p" style="--t:14.94;--y:-26;--to:18;--d:31"></i><i class="p" style="--t:16.25;--y:12;--to:18;--d:32"></i><i class="p" style="--t:16.48;--y:-27;--to:18;--d:33"></i><i class="p" style="--t:16.57;--y:-37;--to:18;--d:34"></i><i class="p" style="--t:16.74;--y:35;--to:18;--d:35"></i><i class="p" style="--t:16.75;--y:-44;--to:18;--d:36"></i><i class="p" style="--t:16.77;--y:30;--to:18;--d:37"></i><i class="p" style="--t:17.02;--y:-27;--to:18;--d:38"></i><i class="p" style="--t:17.18;--y:-21;--to:18;--d:39"></i><i class="p" style="--t:17.44;--y:14;--to:18;--d:40"></i><i class="p" style="--t:17.5;--y:11;--to:18;--d:41"></i><i class="p" style="--t:17.53;--y:-26;--to:18;--d:42"></i><i class="p" style="--t:18.78;--y:-48;--to:23.4;--d:43"></i><i class="p" style="--t:21.25;--y:-14;--to:23.4;--d:44"></i><i class="p" style="--t:21.31;--y:17;--to:23.4;--d:45"></i><i class="p m" style="--t:8.2;--y:0"></i><i class="p m" style="--t:10.9;--y:0"></i><i class="p m" style="--t:15.3;--y:0"></i><i class="p m" style="--t:20.4;--y:0"></i>
+      <span class="beat" style="--t:12.5"><b>12:30</b></span>
+      <span class="beat" style="--t:18"><b>18:00</b></span>
+      <span class="later">morgen →</span>
+    </div>
+    <div class="day-hours" aria-hidden="true"><span style="--t:0">0:00</span><span style="--t:6">6:00</span><span style="--t:12">12:00</span><span style="--t:18">18:00</span><span style="--t:24">24:00</span></div>
+    <div class="day-foot">
+      <p class="day-cap off">Ohne Takt meldet sich jede App, wann sie will. Den ganzen Tag, jedes Mal ein kleiner Ruck.</p>
+      <p class="day-cap on">Mit Takt wartet der Rest und kommt gesammelt, um 12:30 und um 18:00. Deine Menschen kommen weiter sofort durch.</p>
+      <p class="legend"><span><i></i>Apps</span><span><i class="m"></i>Deine Menschen</span><span><i class="b"></i>Dein Takt</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="sec wrap" id="ansichten">
+  <div class="sec-head reveal">
+    <p class="kicker"><i></i>Drei Ansichten, ein Kern</p>
+    <h2>Wie soll sich dein Handy <em>anfühlen?</em></h2>
+    <p>Drei vollständige Startbildschirme, die alle dasselbe können. Wechsle jederzeit oder nach Tageszeit, etwa Fokus tagsüber und Ruhig am Abend. <span class="js-only">Tipp eine an, und diese Seite zieht sich gleich mit um.</span></p>
+  </div>
+  <div class="look-cards">
+    <button type="button" class="look-card lc-f" data-set-look="fokus" aria-pressed="true">
+      <span class="phone"><span class="screen"><img src="img/shots/de/fokus-home.webp" width="600" height="1304" loading="lazy" alt=""></span></span>
+      <span class="lc-name">Fokus <small>Aktiv</small></span>
+      <span class="lc-desc">Kräftige Farben, große Flächen, die Restzeit groß im Blick. Gut, wenn dein Kopf gern springt.</span>
+      <span class="lc-font">Bricolage Grotesque · Atkinson Hyperlegible</span>
+    </button>
+    <button type="button" class="look-card lc-p" data-set-look="papier" aria-pressed="false">
+      <span class="phone"><span class="screen"><img src="img/shots/de/papier-home.webp" width="600" height="1304" loading="lazy" alt=""></span></span>
+      <span class="lc-name">Papier <small>Aktiv</small></span>
+      <span class="lc-desc">Hell wie ein Tagesplaner, mit Randlinie und Registerreitern. Für alle, die gern planen und schreiben.</span>
+      <span class="lc-font">Newsreader · Inter</span>
+    </button>
+    <button type="button" class="look-card lc-r" data-set-look="ruhig" aria-pressed="false">
+      <span class="phone"><span class="screen"><img src="img/shots/de/ruhig-home.webp" width="600" height="1304" loading="lazy" alt=""></span></span>
+      <span class="lc-name">Ruhig <small>Aktiv</small></span>
+      <span class="lc-desc">Dunkel, warm, zurückhaltend. Fast nur Text und viel Raum, damit nichts zieht.</span>
+      <span class="lc-font">Inter</span>
+    </button>
+  </div>
+</section>
+
+<section class="sec wrap feat" id="takt">
+  <div class="feat-text reveal">
+    <p class="kicker"><i></i>Dein Takt</p>
+    <h2>Benachrichtigungen kommen, wann <em>du</em> willst.</h2>
+    <p>Was nicht von Deinen Menschen kommt, legt Takt in einen verschlossenen Briefkasten. Zu deinen Zeiten, zum Beispiel um 12:30 und um 18:00, öffnet er sich: eine einzige ruhige Benachrichtigung, darin alles nach App sortiert.</p>
+    <p>Dazwischen steht auf dem Startbildschirm nur: <strong>Nächster Takt um 18:00.</strong> Keine roten Zahlen, keine Vorschau.</p>
+    <ul class="facts">
+      <li>Anrufe, Wecker, Navigation, Musik und Einmal-Codes kommen immer sofort.</li>
+      <li>Apps, die dir wichtig sind, etwa Kalender, Karten oder Banking, lässt du direkt durch.</li>
+      <li>Eine bis sechs Zeiten, frei wählbar. Jetzt schon abholen oder pausieren geht jederzeit.</li>
+    </ul>
+  </div>
+  <div class="feat-demo reveal">
+    <div class="demo takt-demo waiting">
+      <div class="demo-bar"><b data-clock>16:42</b><span>Mittwoch</span></div>
+      <div class="mailbox">
+        <div class="box" aria-hidden="true"><i class="drop"></i><i class="drop"></i><i class="drop"></i><div class="box-body"></div><div class="box-slot"></div><svg class="box-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="5" y="11" width="14" height="10" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></div>
+        <p class="mb-title">Nächster Takt um 18:00</p>
+        <p class="mb-sub">Bis dahin bleibt der Briefkasten zu.</p>
+      </div>
+      <div class="digest">
+        <div class="dg-head">
+          <p class="dg-k">Dein Takt</p>
+          <p class="dg-t"><span class="lk lk-fokus">Dein Takt ist da</span><span class="lk lk-papier">Deine Post</span><span class="lk lk-ruhig">Takt um 18:00</span></p>
+          <p class="dg-s">Gesammelt seit 12:30</p>
+        </div>
+        <p class="dg-letter">Hallo, seit 12:30 ist Folgendes für dich angekommen. Nichts davon war eilig.</p>
+        <div class="dg-group"><p class="dg-app">Gmail</p><p><b>Stadtbibliothek</b> Deine Vormerkung liegt zur Abholung bereit.</p><p><b>Wochenmarkt-Post</b> Was es diese Woche frisch gibt</p></div>
+        <div class="dg-group"><p class="dg-app">YouTube</p><p><b>Kochen mit Kai</b> Neues Video: Linsen-Curry in 20 Minuten</p></div>
+        <div class="dg-group"><p class="dg-app">Fotos</p><p><b>Vor einem Jahr</b> Schau dir deine Erinnerungen vom Wochenende an.</p></div>
+      </div>
+      <div class="takt-ctl js-only"><button type="button" class="chip solid" data-takt>Bis 18:00 vorspulen</button></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec wrap feat flip" id="menschen">
+  <div class="feat-text reveal">
+    <p class="kicker"><i></i>Deine Menschen</p>
+    <h2>Wer dir wichtig ist, kommt <em>immer</em> durch.</h2>
+    <p>Bis zu fünf Menschen stehen auf deinem Startbildschirm. Ihre Nachrichten warten nie auf einen Takt. Ein Punkt zeigt, dass jemand geschrieben hat, ohne Zahl.</p>
+    <p>Wisch nach rechts, um anzurufen, nach links, um zu schreiben. Pro Person wählst du den Messenger, den ihr wirklich nutzt.</p>
+    <ul class="facts">
+      <li>Gruppen-Chats zählen nur, wenn du sie selbst hinzufügst.</li>
+    </ul>
+  </div>
+  <div class="feat-demo reveal">
+    <div class="demo">
+      <p class="people-k">Deine Menschen · kommen sofort</p>
+      <ul class="people">
+        <li class="person" tabindex="0" data-name="Anna" data-app="Signal" aria-label="Anna, Signal, neue Nachricht. Pfeil rechts: anrufen, Pfeil links: schreiben."><div class="p-acts" aria-hidden="true"><span class="p-call"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Anrufen</span><span class="p-write">Schreiben<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z"/></svg></span></div><div class="p-row"><span class="p-name">Anna</span><span class="p-dot"></span><span class="p-app">Signal</span></div></li>
+        <li class="person" tabindex="0" data-name="Mama" data-app="SMS" aria-label="Mama, SMS. Pfeil rechts: anrufen, Pfeil links: schreiben."><div class="p-acts" aria-hidden="true"><span class="p-call"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Anrufen</span><span class="p-write">Schreiben<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z"/></svg></span></div><div class="p-row"><span class="p-name">Mama</span><span class="p-app">SMS</span></div></li>
+        <li class="person" tabindex="0" data-name="Lea" data-app="Signal" aria-label="Lea, Signal. Pfeil rechts: anrufen, Pfeil links: schreiben."><div class="p-acts" aria-hidden="true"><span class="p-call"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Anrufen</span><span class="p-write">Schreiben<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z"/></svg></span></div><div class="p-row"><span class="p-name">Lea</span><span class="p-app">Signal</span></div></li>
+        <li class="person" tabindex="0" data-name="Ben" data-app="SMS" aria-label="Ben, SMS. Pfeil rechts: anrufen, Pfeil links: schreiben."><div class="p-acts" aria-hidden="true"><span class="p-call"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Anrufen</span><span class="p-write">Schreiben<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z"/></svg></span></div><div class="p-row"><span class="p-name">Ben</span><span class="p-app">SMS</span></div></li>
+      </ul>
+      <p class="people-msg js-only" aria-live="polite">Zieh eine Zeile zur Seite, oder nutze die Pfeiltasten.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec wrap feat" id="jetzt">
+  <div class="feat-text reveal">
+    <p class="kicker"><i></i>Jetzt-Zeile</p>
+    <h2>Was als Nächstes kommt, steht <em>ganz oben.</em></h2>
+    <p>Unter der Uhr steht dein nächster Termin, mit einer Restzeit, die mitläuft, und einem Balken, der sich leert. Darunter eine zweite, kleinere Zeile: wo und wann.</p>
+    <p>Kein Termin, aber ein Vorhaben? Lange drücken und einen eigenen Jetzt-Text setzen, etwa <strong>„Steuererklärung, bis 16 Uhr“</strong>. Auf Wunsch kommt zehn Minuten vor einem Termin ein sanfter Hinweis, ohne Ton.</p>
+  </div>
+  <div class="feat-demo reveal">
+    <div class="demo now-demo">
+      <div class="now-tabs js-only" role="group" aria-label="Beispiel">
+        <button type="button" class="chip" data-now="event" aria-pressed="true">Termin</button>
+        <button type="button" class="chip" data-now="own" aria-pressed="false">Eigener Jetzt-Text</button>
+      </div>
+      <div class="now-block">
+        <p class="now-k"><span>Jetzt</span><span data-mode="event">um 11:00</span><span data-mode="own" hidden>bis 16:00</span></p>
+        <div class="now-main">
+          <p class="now-title"><span data-mode="event">Zahnarzt</span><span data-mode="own" hidden>Steuererklärung</span></p>
+          <p class="now-left" data-left>42 Min.</p>
+        </div>
+        <p class="now-sub"><span data-mode="event">Praxis am Markt · um 11:00</span><span data-mode="own" hidden>Danach: Laufen mit Lea um 17:30</span></p>
+        <div class="now-bar"><span style="--p:.7"></span></div>
+        <div class="now-scale" aria-hidden="true"><span>jetzt</span><span data-mode="event">11:00</span><span data-mode="own" hidden>16:00</span></div>
+      </div>
+      <p class="now-next">Nächster Takt um 12:30</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec wrap feat flip" id="parken">
+  <div class="feat-text reveal">
+    <p class="kicker"><i></i>Gedanken parken</p>
+    <h2>Kurz festhalten, <em>statt</em> im Feed zu landen.</h2>
+    <p>Ein Einfall kommt, ausgerechnet jetzt. Ein Tipp, und er ist geparkt. Links und Text aus jeder App parkst du über „Teilen“.</p>
+    <p>Entsperrst du dein Handy später ziellos und öffnest nichts, zeigt Takt dir zuerst einen deiner eigenen Gedanken: <strong>„Du wolltest: Mama zurückrufen.“</strong> Höchstens dreimal am Tag, nie während eines Termins, abschaltbar.</p>
+  </div>
+  <div class="feat-demo reveal">
+    <div class="demo park-demo">
+      <form class="park-form js-only" autocomplete="off">
+        <label class="vh" for="park-in">Gedanke zum Parken</label>
+        <input id="park-in" type="text" maxlength="80" placeholder="Was geht dir durch den Kopf?" enterkeyhint="done">
+        <button type="submit">Parken</button>
+      </form>
+      <p class="park-k">Geparkt</p>
+      <ul class="park-list">
+        <li><span>Mama zurückrufen wegen Sonntag</span><button type="button">Erledigt</button></li>
+        <li><span>Fahrradlicht reparieren</span><button type="button">Erledigt</button></li>
+      </ul>
+      <div class="nudge">
+        <p class="nudge-k">Kurz entsperrt, nichts geöffnet. Du wolltest:</p>
+        <p class="nudge-t" aria-live="polite">Mama zurückrufen wegen Sonntag</p>
+      </div>
+      <p class="demo-hint js-only">Nur zum Ausprobieren. Nichts davon wird gespeichert.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec wrap feat" id="woche">
+  <div class="feat-text reveal">
+    <p class="kicker"><i></i>Deine Woche</p>
+    <h2>Entdecken, <em>nicht</em> bewerten.</h2>
+    <p>Deine Termine der nächsten sieben Tage auf einen Blick. Dazu bis zu drei Muster aus der letzten Woche, freundlich formuliert und ohne Gesamtzahl als Urteil.</p>
+    <p>Wenn du magst, wählst du ein kleines Experiment für eine Woche. Danach gibt es einen neutralen Vergleich, vorher und nachher. Keine Noten, keine Streaks, keine Farben für gut oder schlecht.</p>
+  </div>
+  <div class="feat-demo reveal">
+    <div class="demo week-demo">
+      <div class="wk-days" role="tablist" aria-label="Die nächsten sieben Tage">
+        <button type="button" role="tab" id="wt0" aria-controls="wd0" aria-selected="true">Heute<b>16</b><i></i></button>
+        <button type="button" role="tab" id="wt1" aria-controls="wd1" aria-selected="false" tabindex="-1">Do<b>17</b><i></i></button>
+        <button type="button" role="tab" id="wt2" aria-controls="wd2" aria-selected="false" tabindex="-1">Fr<b>18</b><i></i></button>
+        <button type="button" role="tab" id="wt3" aria-controls="wd3" aria-selected="false" tabindex="-1">Sa<b>19</b><i></i></button>
+        <button type="button" role="tab" id="wt4" aria-controls="wd4" aria-selected="false" tabindex="-1">So<b>20</b><i></i></button>
+        <button type="button" role="tab" id="wt5" aria-controls="wd5" aria-selected="false" tabindex="-1">Mo<b>21</b><i class="no"></i></button>
+        <button type="button" role="tab" id="wt6" aria-controls="wd6" aria-selected="false" tabindex="-1">Di<b>22</b><i></i></button>
+      </div>
+      <ol class="wk-list" role="tabpanel" id="wd0" aria-labelledby="wt0">
+        <li><time>11:00</time><span><b>Zahnarzt</b><small>Praxis am Markt</small></span></li>
+        <li><time>17:30</time><span><b>Laufen mit Lea</b><small>Stadtpark</small></span></li>
+        <li><time>19:30</time><span><b>Abendessen bei Mama</b></span></li>
+      </ol>
+      <ol class="wk-list" role="tabpanel" id="wd1" aria-labelledby="wt1" hidden><li><time>19:00</time><span><b>Yoga</b><small>Studio Nord</small></span></li></ol>
+      <ol class="wk-list" role="tabpanel" id="wd2" aria-labelledby="wt2" hidden><li><time>18:30</time><span><b>Elternabend</b><small>Grundschule</small></span></li></ol>
+      <ol class="wk-list" role="tabpanel" id="wd3" aria-labelledby="wt3" hidden><li><time>20:00</time><span><b>Kino mit Ben</b></span></li></ol>
+      <ol class="wk-list" role="tabpanel" id="wd4" aria-labelledby="wt4" hidden><li><time>15:00</time><span><b>Oma besuchen</b></span></li></ol>
+      <ol class="wk-list" role="tabpanel" id="wd5" aria-labelledby="wt5" hidden><li class="wk-free">Noch nichts geplant.</li></ol>
+      <ol class="wk-list" role="tabpanel" id="wd6" aria-labelledby="wt6" hidden><li><time>12:00</time><span><b>Mittagessen mit Jonas</b></span></li></ol>
+      <div class="wk-pat">
+        <p class="wk-pat-k">Ein Muster aus der letzten Woche</p>
+        <p class="wk-pat-t">Zwischen 22 und 23 Uhr warst du an mehreren Abenden länger als 20 Minuten in einer Video-App.</p>
+        <fieldset class="wk-exp">
+          <legend>Ein Experiment für die nächste Woche?</legend>
+          <label><input type="radio" name="exp"><span>Video-App ab 22 Uhr nicht in der Suche</span></label>
+          <label><input type="radio" name="exp"><span>Zusätzlicher Takt um 21:00</span></label>
+          <label><input type="radio" name="exp"><span>Keins, danke</span></label>
+        </fieldset>
+        <p class="wk-note">Eins oder keins, beides ist in Ordnung.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec wrap feat flip" id="apps">
+  <div class="feat-text reveal">
+    <p class="kicker"><i></i>Apps finden</p>
+    <h2>Finden, was du suchst, <em>auch vertippt.</em></h2>
+    <p>Nach oben wischen öffnet die Suche. Sie verzeiht Tippfehler und versteht Anfangsbuchstaben: <strong>„gm“</strong> findet Google Maps. Die Buchstabenleiste am Rand erreichst du mit dem Daumen.</p>
+    <p>Feed-Apps erscheinen gedämpft. Gesperrt wird nichts, du entscheidest.</p>
+  </div>
+  <div class="feat-demo reveal">
+    <div class="demo apps-demo">
+      <label class="vh" for="app-q">App suchen</label>
+      <input class="apps-q" id="app-q" type="search" placeholder="Suchen, z. B. „gm“" autocomplete="off" spellcheck="false" enterkeyhint="search">
+      <div class="apps-body">
+        <ul class="app-list" aria-label="Apps">
+          <li data-l="C">Chrome</li><li data-l="D">Dateien</li><li data-l="D">Drive</li><li data-l="E">Einstellungen</li><li data-l="F">Fotos</li><li data-l="G">Gmail</li><li data-l="G">Google Maps</li><li data-l="I" class="feed">Instagram</li><li data-l="K">Kalender</li><li data-l="K">Kamera</li><li data-l="K">Kontakte</li><li data-l="N">Nachrichten</li><li data-l="R" class="feed">Reddit</li><li data-l="S">Signal</li><li data-l="S">Spotify</li><li data-l="T">Telefon</li><li data-l="T" class="feed">TikTok</li><li data-l="U">Uhr</li><li data-l="W">Wetter</li><li data-l="W">WhatsApp</li><li data-l="Y" class="feed">YouTube</li>
+        </ul>
+        <div class="az js-only" role="group" aria-label="Buchstabenleiste"><button type="button">C</button><button type="button">D</button><button type="button">E</button><button type="button">F</button><button type="button">G</button><button type="button">I</button><button type="button">K</button><button type="button">N</button><button type="button">R</button><button type="button">S</button><button type="button">T</button><button type="button">U</button><button type="button">W</button><button type="button">Y</button></div>
+      </div>
+      <p class="demo-hint js-only">Probier „gm“, „kalnder“ oder „yutube“.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec wrap" id="einblick">
+  <div class="sec-head reveal">
+    <p class="kicker"><i></i>Einblick</p>
+    <h2>So sieht es <em>aus.</em></h2>
+    <p>Echte Bildschirme aus der App, in der Ansicht, die du oben gewählt hast. Alle Namen, Termine und Nachrichten sind erfunden.</p>
+  </div>
+  <div class="shots lk lk-fokus lk-flex">
+    <figure><span class="phone"><span class="screen"><img src="img/shots/de/fokus-home.webp" width="600" height="1304" loading="lazy" alt="Fokus-Startseite mit JETZT-Block „Zahnarzt, 42 Min.“, Deinen Menschen und nächstem Takt."></span></span><figcaption>Startseite mit JETZT-Block</figcaption></figure>
+    <figure><span class="phone"><span class="screen"><img src="img/shots/de/fokus-takt.webp" width="600" height="1304" loading="lazy" alt="Takt-Seite „Dein Takt ist da“: gesammelte Benachrichtigungen nach App sortiert, mit „Alles gelesen“."></span></span><figcaption>Dein Takt ist da, nach App sortiert</figcaption></figure>
+    <figure><span class="phone"><span class="screen"><img src="img/shots/de/fokus-nudge.webp" width="600" height="1304" loading="lazy" alt="Nach zielloser Entsperrung: „Du wolltest: Mama zurückrufen wegen Sonntag“, mit Erledigt und Später."></span></span><figcaption>Nach einer ziellosen Entsperrung</figcaption></figure>
+    <figure><span class="phone"><span class="screen"><img src="img/shots/de/fokus-park.webp" width="600" height="1304" loading="lazy" alt="Gedanken parken: Eingabefeld „Was geht dir durch den Kopf?“ und Liste geparkter Gedanken."></span></span><figcaption>Gedanken parken</figcaption></figure>
+    <figure><span class="phone"><span class="screen"><img src="img/shots/de/fokus-review.webp" width="600" height="1304" loading="lazy" alt="Deine Woche: Termine von heute bis Sonntag, darunter Muster der letzten 7 Tage."></span></span><figcaption>Deine Woche</figcaption></figure>
+  </div>
+  <div class="shots lk lk-papier lk-flex">
+    <figure><span class="phone"><span class="screen"><img src="img/shots/de/papier-home.webp" width="600" height="1304" loading="lazy" alt="Papier-Startseite wie ein Tagesplaner, mit Randspalte und Registerreitern."></span></span><figcaption>Startseite wie ein Tagesplaner</figcaption></figure>
+    <figure><span class="phone"><span class="screen"><img src="img/shots/de/papier-takt.webp" width="600" height="1304" loading="lazy" alt="„Deine Post“: der Takt als Brief, beginnend mit „Hallo, seit 08:00 ist Folgendes für dich angekommen.“"></span></span><figcaption>Deine Post: der Takt als Brief</figcaption></figure>
+    <figure><span class="phone"><span class="screen"><img src="img/shots/de/papier-park.webp" width="600" height="1304" loading="lazy" alt="Geparkte Gedanken in Serifenschrift, mit Erledigt zum Abhaken."></span></span><figcaption>Geparkte Gedanken</figcaption></figure>
+  </div>
+  <div class="shots lk lk-ruhig lk-flex">
+    <figure><span class="phone"><span class="screen"><img src="img/shots/de/ruhig-home.webp" width="600" height="1304" loading="lazy" alt="Ruhig-Startseite: große Uhr, Jetzt-Zeile mit dünnem Balken, Deine Menschen und Lieblings-Apps."></span></span><figcaption>Startseite, fast nur Text</figcaption></figure>
+    <figure><span class="phone"><span class="screen"><img src="img/shots/de/ruhig-swipe.webp" width="600" height="1304" loading="lazy" alt="Die Zeile „Anna“ ist zur Seite gewischt, daneben erscheint „Anrufen“."></span></span><figcaption>Wischen zum Anrufen</figcaption></figure>
+    <figure><span class="phone"><span class="screen"><img src="img/shots/de/ruhig-apps.webp" width="600" height="1304" loading="lazy" alt="App-Suche mit Textliste und Buchstabenleiste am rechten Rand."></span></span><figcaption>Suche mit Buchstabenleiste</figcaption></figure>
+  </div>
+</section>
+
+<section class="sec wrap" id="versprechen">
+  <div class="sec-head reveal">
+    <p class="kicker"><i></i>Versprochen</p>
+    <h2>Was Takt <em>nicht</em> tut.</h2>
+  </div>
+  <ul class="nots reveal">
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M6.6 6.6l10.8 10.8"/></svg><strong>Keine Werbung.</strong><span>Nicht jetzt und nicht später.</span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M6.6 6.6l10.8 10.8"/></svg><strong>Kein Tracking.</strong><span>Keine Analyse, keine Werbe-ID, keine Absturzberichte an Dritte.</span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M6.6 6.6l10.8 10.8"/></svg><strong>Kein Konto, keine Cloud.</strong><span>Alles bleibt auf deinem Gerät.</span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M6.6 6.6l10.8 10.8"/></svg><strong>Kein Bedienungshilfen-Dienst.</strong><span>Takt liest keine Bildschirminhalte.</span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M6.6 6.6l10.8 10.8"/></svg><strong>Keine Sperren.</strong><span>Jede App bleibt erreichbar. Feed-Apps erscheinen nur gedämpft.</span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M6.6 6.6l10.8 10.8"/></svg><strong>Keine Noten, keine Streaks.</strong><span>Und keine roten Zahlen, die dich zurückholen.</span></li>
+  </ul>
+  <div class="net reveal">
+    <p>Die einzige Netzwerkverbindung ist das Wetter.</p>
+    <p>Und auch nur, wenn du es einschaltest: Dann geht dein ungefährer Standort, auf etwa 1 km gerundet, an den Wetterdienst Open-Meteo. Gesammelte Benachrichtigungen bleiben auf dem Gerät und werden nach 7 Tagen gelöscht. <a href="datenschutz.html">Datenschutz im Detail</a></p>
+  </div>
+</section>
+
+<section class="sec wrap" id="fragen">
+  <div class="sec-head reveal">
+    <p class="kicker"><i></i>Fragen</p>
+    <h2>Gut zu <em>wissen.</em></h2>
+  </div>
+  <div class="faq reveal">
+    <details>
+      <summary>Welche Berechtigungen braucht Takt, und wofür?</summary>
+      <div class="a">
+        <p>Vor jeder Anfrage erklärt Takt auf einem eigenen Bildschirm, wofür sie dient. Du kannst jede ablehnen.</p>
+        <ul>
+          <li><strong>Benachrichtigungszugriff:</strong> für deinen Takt und die Nachrichtenpunkte bei Deinen Menschen. Inhalte bleiben auf dem Gerät.</li>
+          <li><strong>Kontakte</strong> (optional): Deine Menschen auswählen.</li>
+          <li><strong>Kalender</strong> (optional): Jetzt-Zeile und Deine Woche.</li>
+          <li><strong>Nutzungszugriff</strong> (optional): Muster für Deine Woche, nur auf dem Gerät ausgewertet.</li>
+          <li><strong>Benachrichtigungen senden:</strong> eine Sammel-Benachrichtigung je Takt.</li>
+          <li><strong>Ungefährer Standort</strong> (optional): Wetter neben dem Datum.</li>
+        </ul>
+      </div>
+    </details>
+    <details>
+      <summary>Sperrt Takt Apps?</summary>
+      <div class="a"><p>Nein. Takt sperrt nichts und bestraft nichts, jede App ist jederzeit erreichbar. Feed-Apps erscheinen nur gedämpft. Ein Experiment aus Deiner Woche, etwa eine App abends aus der Suche zu nehmen, wählst du selbst, und es endet nach einer Woche.</p></div>
+    </details>
+    <details>
+      <summary>Was passiert mit meinen Benachrichtigungen?</summary>
+      <div class="a"><p>Was nicht von Deinen Menschen oder einer App kommt, die du durchlässt, hält Takt zurück. App, Titel, Text und Zeit werden nur auf deinem Gerät gespeichert und nach spätestens 7 Tagen gelöscht. Zur Takt-Zeit bekommst du eine einzige Benachrichtigung; die Takt-Seite zeigt alles nach App sortiert, ein Tipp öffnet die App.</p><p>Anrufe, Wecker, Navigation, Musik und Einmal-Codes kommen immer sofort.</p></div>
+    </details>
+    <details>
+      <summary>Ab welcher Android-Version läuft Takt?</summary>
+      <div class="a"><p>Ab Android 11.</p></div>
+    </details>
+    <details>
+      <summary>Gibt es Grenzen?</summary>
+      <div class="a"><p>Ja, offen gesagt: Was Takt zurückhält, siehst du bis zum nächsten Takt auch nicht auf der Smartwatch. Und manche Hersteller beenden Apps im Hintergrund. Takt zeigt dir, wie du das erlaubst, damit dein Takt pünktlich kommt.</p></div>
+    </details>
+  </div>
+</section>
+
+<section class="sec wrap outro" id="laden">
+  <div class="reveal">
+    <h2>Dein Handy, <em>in deinem Takt.</em></h2>
+    <p>Takt Launcher kommt bald zu Google Play. Für Android 11 und neuer, ohne Konto und ohne Werbung.</p>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.kevinnovation.takt" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 3.8v16.4c0 .8.9 1.3 1.6.8l13-8.2c.6-.4.6-1.3 0-1.7l-13-8.1C5.9 2.5 5 3 5 3.8Z"/></svg>Bald bei Google Play</a>
+  </div>
+</section>
+
 </main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <a class="brand" href="./"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#16141F"/><rect x="12" y="26" width="7" height="16" rx="3.5" fill="#B9A2FF"/><rect x="23" y="18" width="7" height="28" rx="3.5" fill="#FF8A3D"/><rect x="34" y="24" width="7" height="18" rx="3.5" fill="#3DD6B0"/><rect x="45" y="14" width="7" height="34" rx="3.5" fill="#FFD84D"/></svg>Takt Launcher</a>
+    <nav aria-label="Rechtliches und Sprache">
+      <a href="datenschutz.html">Datenschutz</a>
+      <a href="impressum.html">Impressum</a>
+      <a href="en/" hreflang="en" lang="en">English</a>
+    </nav>
+    <span>© 2026 Kevin Paul</span>
+  </div>
+</footer>
 </body>
 </html>
